@@ -9,10 +9,7 @@ const AboutMe = () => {
           <p className="indent-8 text-justify lg:indent-0 dark:text-white">
             <span className="text-orange-600 font-bold text-2xl">S</span>ou
             Maxjannyfer, mais conhecido como Max. Sou um desenvolvedor web em constante evolução,
-            focado no front-end com React, mas também explorando o back-end para
-            ampliar minhas habilidades. Tenho experiência prática com integração
-            de APIs e estou sempre buscando aprimorar meus conhecimentos em todo o
-            espectro do desenvolvimento web.
+            focado em C# e .NET, mas também tenho experiência em React.
           </p>
           <p className="indent-8 text-justify lg:indent-0 dark:text-white">
             <span className="text-orange-600 font-bold text-2xl">A</span>ntes de
