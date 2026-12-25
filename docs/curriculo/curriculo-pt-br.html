@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Currículo | Maxjannyfer Malato | Desenvolvedor Full Stack</title>
+  <meta name="author" content="Maxjannyfer Malato" />
+  <!--
+    Versão PÚBLICA do currículo (LGPD): sem telefone, e-mail, endereço ou dados pessoais.
+    A versão com WhatsApp é privada e nunca deve ser versionada (ver .gitignore).
+    Para gerar o PDF, siga docs/curriculo/README.md.
+  -->
+  <style>
+    @page { size: A4; margin: 12mm 15mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Carlito", "Calibri", "Liberation Sans", Arial, sans-serif;
+      font-size: 10pt;
+      line-height: 1.32;
+      /* Ligaduras (fi, ti) viram um único glifo e atrapalham a leitura por ATS. */
+      font-variant-ligatures: none;
+      font-feature-settings: "liga" 0, "clig" 0;
+      color: #1f2937;
+    }
+    a { color: inherit; text-decoration: none; }
+    header { text-align: center; padding-bottom: 8pt; border-bottom: 1.5pt solid #ea580c; }
+    h1 { font-size: 21pt; font-weight: 700; letter-spacing: .5pt; color: #111827; }
+    .headline { font-size: 12pt; font-weight: 700; color: #ea580c; margin-top: 2pt; }
+    .contact { margin-top: 4pt; font-size: 9.5pt; color: #374151; }
+    .contact span + span::before { content: " | "; color: #9ca3af; }
+    section { margin-top: 9pt; }
+    h2 {
+      break-after: avoid;
+      font-size: 11pt; font-weight: 700; text-transform: uppercase; letter-spacing: .8pt;
+      color: #111827; border-bottom: .75pt solid #d1d5db; padding-bottom: 2pt; margin-bottom: 6pt;
+    }
+    p { text-align: justify; }
+    .skills { display: grid; grid-template-columns: 34mm 1fr; row-gap: 2pt; column-gap: 6pt; }
+    .skills dt { font-weight: 700; color: #111827; }
+    .org { margin-bottom: 6pt; break-inside: avoid; }
+    .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+    .org-name { font-weight: 700; font-size: 11pt; color: #111827; }
+    .role { font-weight: 700; color: #111827; margin-top: 3pt; }
+    .date { font-size: 9.5pt; color: #4b5563; white-space: nowrap; }
+    ul { margin: 2pt 0 0 13pt; }
+    li { margin-bottom: 1.5pt; }
+    .muted { color: #4b5563; font-weight: 400; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MAXJANNYFER MALATO</h1>
+    <div class="headline">Desenvolvedor Full Stack | C# · .NET · React · TypeScript</div>
+    <div class="contact">
+      <span>São Luís – MA, Brasil</span>
+      <span><a href="https://www.linkedin.com/in/maxmalato/">linkedin.com/in/maxmalato</a></span>
+      <span><a href="https://github.com/maxmalato">github.com/maxmalato</a></span>
+      <span><a href="https://maxmalato.netlify.app/">maxmalato.netlify.app</a></span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Resumo profissional</h2>
+    <p>
+      Desenvolvedor Full Stack com foco em C#/.NET e React/TypeScript. Desde 2025 desenvolvo APIs RESTful
+      (ASP.NET Core, Entity Framework Core, SQL Server, DDD) e interfaces em React para o sistema principal
+      da empresa onde atuo, após mais de 6 anos em suporte e análise de sistemas na mesma organização
+      (9 anos de TI no total). Essa trajetória me dá visão de negócio, agilidade para diagnosticar problemas
+      em produção e proximidade com quem usa o sistema no dia a dia. Experiência em times ágeis
+      (Scrum/Kanban) com Pull Requests e code review.
+    </p>
+  </section>
+
+  <section>
+    <h2>Competências técnicas</h2>
+    <dl class="skills">
+      <dt>Backend</dt>
+      <dd>C#, .NET, ASP.NET Core, Entity Framework Core, APIs RESTful, ASP.NET Core Identity, DDD (Domain-Driven Design), Node.js, Prisma</dd>
+      <dt>Frontend</dt>
+      <dd>React, TypeScript, JavaScript (ES6+), Next.js, HTML5, CSS3, Tailwind CSS, Blazor, Bootstrap</dd>
+      <dt>Bancos de dados</dt>
+      <dd>SQL Server, PostgreSQL</dd>
+      <dt>Ferramentas</dt>
+      <dd>Git, GitHub, Docker, desenvolvimento assistido por IA</dd>
+      <dt>Metodologias</dt>
+      <dd>Scrum, Kanban, Pull Requests e code review</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Experiência profissional</h2>
+
+    <div class="org">
+      <div class="row">
+        <span class="org-name">VIP Leilões <span class="muted">(Vip Gestão SA)</span></span>
+        <span class="date">Fev/2019 – Presente</span>
+      </div>
+
+      <div class="row role">
+        <span>Desenvolvedor Full Stack</span>
+        <span class="date">Ago/2025 – Presente</span>
+      </div>
+      <ul>
+        <li>Desenvolvo e mantenho APIs RESTful do sistema principal da empresa com C#, .NET, Entity Framework Core e SQL Server, aplicando princípios de Domain-Driven Design (DDD).</li>
+        <li>Construo interfaces dinâmicas e tipadas com React e TypeScript, integradas às APIs do backend.</li>
+        <li>Atuo em paralelo com o suporte sistêmico durante a migração para o time de desenvolvimento, usando o conhecimento do negócio para diagnosticar e corrigir problemas em produção.</li>
+      </ul>
+
+      <div class="row role">
+        <span>Analista de TI / Suporte Sistêmico</span>
+        <span class="date">Fev/2019 – Presente</span>
+      </div>
+      <ul>
+        <li>Responsável pela estabilidade e pelo suporte sistêmico das operações em diversas unidades, garantindo a continuidade do negócio.</li>
+        <li>Gestão e resolução de chamados técnicos (Lecom, Teams), com foco na integridade dos dados de clientes, comitentes e pátios.</li>
+      </ul>
+    </div>
+
+    <div class="org">
+      <div class="row">
+        <span class="org-name">Pipoca Ágil <span class="muted">(trabalho voluntário)</span></span>
+        <span class="date">Abr/2025 – Fev/2026</span>
+      </div>
+      <div class="role">Desenvolvedor Frontend</div>
+      <ul>
+        <li>Desenvolvimento da plataforma da ONG Gabriel, iniciativa de prevenção ao suicídio que conecta pacientes e psicólogos, com Next.js, TypeScript e Tailwind CSS.</li>
+        <li>Integração com banco de dados PostgreSQL via Prisma ORM.</li>
+        <li>Atuação integral sob Scrum, com Git/GitHub, Pull Requests e code review.</li>
+      </ul>
+    </div>
+
+    <div class="org">
+      <div class="row">
+        <span class="org-name">Dr. SuporTI</span>
+        <span class="date">Out/2017 – Fev/2019</span>
+      </div>
+      <div class="role">Analista de Suporte Técnico</div>
+      <ul>
+        <li>Suporte técnico presencial e remoto a clientes corporativos, incluindo administração e configuração de servidores Windows Server.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Formação acadêmica</h2>
+    <div class="org">
+      <div class="row">
+        <span><strong>Pós-Graduação em Desenvolvimento Full Stack</strong> — Faculdade Descomplica</span>
+        <span class="date">2023 – 2024</span>
+      </div>
+      <div class="row">
+        <span><strong>Tecnólogo (CST) em Redes de Computadores</strong> — Faculdade Pitágoras, São Luís – MA</span>
+        <span class="date">2016 – 2019</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Idiomas</h2>
+    <p>Português: nativo · Inglês: básico, em estudo ativo</p>
+  </section>
+</body>
+</html>
