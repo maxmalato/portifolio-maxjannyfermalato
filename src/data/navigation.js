@@ -1,5 +1,6 @@
+// Os rótulos ficam em src/i18n (nav.items), pela chave key.
 export const navItems = [
-  { href: "#aboutMe", label: "Sobre Mim" },
-  { href: "#skills", label: "Habilidades" },
-  { href: "#projects", label: "Projetos" },
+  { href: "#aboutMe", key: "about" },
+  { href: "#skills", key: "skills" },
+  { href: "#projects", key: "projects" },
 ];

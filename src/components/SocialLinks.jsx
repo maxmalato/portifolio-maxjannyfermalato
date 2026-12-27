@@ -1,16 +1,16 @@
-import curriculo from "../assets/documents/curriculo-max-malato-pt-br.pdf";
 import { socialLinks } from "../data/socialLinks";
+import { t } from "../i18n";
 
 const SocialLinks = () => {
   return (
-    <section aria-label="Currículo e redes sociais" className="my-8">
+    <section aria-label={t.links.sectionLabel} className="my-8">
       <a
         className="p-2 bg-brand rounded-lg text-white text-lg font-semibold hover:bg-orange-500"
-        href={curriculo}
+        href={t.links.resumeFile}
         target="_blank"
         rel="noopener noreferrer"
       >
-        Currículo
+        {t.links.resume}
       </a>
       <div className="flex gap-5 justify-center pt-4 mt-2">
         {socialLinks.map(({ label, href, icon, color }) => {

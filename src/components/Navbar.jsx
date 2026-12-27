@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { navItems } from "../data/navigation";
+import { t } from "../i18n";
 import ThemeToggle from "./ThemeToggle";
 
 const Navbar = () => {
@@ -15,16 +16,28 @@ const Navbar = () => {
           type="button"
           className="cursor-pointer hover:text-orange-400"
           onClick={toggleAside}
-          aria-label="Abrir menu de navegação"
+          aria-label={t.nav.openMenu}
           aria-expanded={isAsideVisible}
           aria-controls="menu-lateral"
         >
           <i className="bx bx-menu bx-md"></i>
         </button>
-        <a href="#home" aria-label="Voltar ao início">
+        <a href="#home" aria-label={t.nav.home}>
           <i className="bx bx-home-alt bx-tada-hover bx-sm"></i>
         </a>
-        <ThemeToggle />
+        <div className="flex items-center gap-3">
+          <a
+            href={t.nav.language.href}
+            hrefLang={t.nav.language.hrefLang}
+            lang={t.nav.language.hrefLang}
+            aria-label={t.nav.language.ariaLabel}
+            title={t.nav.language.ariaLabel}
+            className="text-sm font-semibold border border-current rounded-md px-1.5 py-0.5 hover:text-orange-400"
+          >
+            {t.nav.language.label}
+          </a>
+          <ThemeToggle />
+        </div>
       </div>
 
       {/* Navegação lateral */}
@@ -35,10 +48,10 @@ const Navbar = () => {
           isAsideVisible ? "opacity-100 scale-100" : "opacity-0 scale-95 pointer-events-none"
         }`}
       >
-        <nav aria-label="Menu Lateral" className="flex flex-col items-start gap-2 p-1">
-          {navItems.map(({ href, label }) => (
+        <nav aria-label={t.nav.sideMenu} className="flex flex-col items-start gap-2 p-1">
+          {navItems.map(({ href, key }) => (
             <a key={href} href={href} className="hover:text-orange-400" onClick={closeAside}>
-              {label}
+              {t.nav.items[key]}
             </a>
           ))}
         </nav>

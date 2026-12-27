@@ -24,78 +24,75 @@ const techs = {
   typescript: { name: "TypeScript", icon: "devicon-typescript-plain colored" },
 };
 
+// As descrições ficam em src/i18n (projects.descriptions), pela chave id.
 export const projects = [
   {
+    id: "duoRicoPro",
     title: "Duo Rico Pro",
-    description: "Novo aplicativo de finanças pessoais para controle de gastos.",
     image: duoRicoProImage,
     demoLink: "https://github.com/maxmalato/DuoRico.Pro",
     codeLink: "https://github.com/maxmalato/DuoRico.Pro",
     techs: [techs.csharp, techs.dotnet, techs.blazor, techs.postgresql, techs.docker],
   },
   {
+    id: "screenSound",
     title: "ScreenSound",
-    description:
-      "Gestão de catálogos musicais, avaliação de artistas e classificação de gêneros.",
     image: screenSoundImage,
     demoLink: "https://github.com/maxmalato/ScreenSound",
     codeLink: "https://github.com/maxmalato/ScreenSound",
     techs: [techs.csharp, techs.dotnet, techs.sqlserver, techs.blazor],
   },
   {
+    id: "dgt",
     title: "DGT",
-    description: "Central de ferramenta para geração e consulta de dados.",
     image: dgtImage,
     demoLink: "https://dgt-data.netlify.app/",
     codeLink: "https://github.com/maxmalato/dev-tools",
     techs: [techs.react, techs.typescript, techs.tailwind],
   },
   {
+    id: "ongGabriel",
     title: "ONG Gabriel",
-    description:
-      "Plataforma de atendimento psicológico para pacientes (Em desenvolvimento).",
     image: ongGabrielImage,
     demoLink: "https://onggabriel.com/",
     codeLink: "https://github.com/usrmaia/ong-gabriel",
     techs: [techs.typescript, techs.nextjs, techs.tailwind, techs.prisma],
   },
   {
+    id: "duoRico",
     title: "Duo Rico",
-    description: "Aplicativo de finanças pessoais para controle de gastos.",
     image: duoRicoImage,
     demoLink: "https://github.com/maxmalato/DuoRico",
     codeLink: "https://github.com/maxmalato/DuoRico",
     techs: [techs.csharp, techs.dotnet, techs.bootstrap, techs.postgresql],
   },
   {
+    id: "assinaturaDigital",
     title: "Assinatura Digital",
-    description: "Crie uma assinatura digital para o seu e-mail.",
     image: signatureImage,
     demoLink: "https://assinatura-digital.netlify.app/",
     codeLink: "https://github.com/maxmalato/assinatura-digital",
     techs: [techs.javascript, techs.react, techs.tailwind],
   },
   {
+    id: "monti",
     title: "Monti.",
-    description: "Uma loja virtual simples, mas com grandes recursos.",
     image: montiImage,
     demoLink: "https://monti-ecommerce.vercel.app/",
     codeLink: "https://github.com/maxmalato/monti",
     techs: [techs.typescript, techs.nextjs, techs.tailwind],
   },
   {
+    id: "gallery",
     title: "Gallery",
-    description:
-      "Buscar imagens e salvar fotos favoritas de forma prática e personalizada.",
     image: galleryImage,
     demoLink: "https://gallery-maxmalato.netlify.app/",
     codeLink: "https://github.com/maxmalato/desafio-galeria-de-imagem-frontendfusion",
     techs: [techs.javascript, techs.react, techs.tailwind],
   },
   {
+    id: "atmos",
     title: "Atmos",
-    description:
-      "Pesquise sobre sua cidade para saber como está o seu clima em tempo real.",
     image: atmosImage,
     demoLink: "https://v0-previsao-do-tempo-app.vercel.app/",
     codeLink: "https://github.com/maxmalato/atmos",

@@ -1,3 +1,4 @@
+import { t } from "../i18n";
 import { useThemeStore } from "../store/useThemeStore";
 
 export default function ThemeToggle() {
@@ -9,7 +10,7 @@ export default function ThemeToggle() {
       type="button"
       onClick={toggleTheme}
       className="cursor-pointer"
-      aria-label={isDark ? "Ativar tema claro" : "Ativar tema escuro"}
+      aria-label={isDark ? t.theme.toLight : t.theme.toDark}
     >
       <i className={`bx ${isDark ? "bxs-sun" : "bxs-moon"} bx-sm bx-tada-hover`}></i>
     </button>
