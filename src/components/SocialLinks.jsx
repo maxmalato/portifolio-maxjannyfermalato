@@ -1,4 +1,4 @@
-import curriculo from "../assets/documents/curriculo-maxjannyfer.pdf";
+import curriculo from "../assets/documents/curriculo-max-malato-pt-br.pdf";
 import { socialLinks } from "../data/socialLinks";
 
 const SocialLinks = () => {
