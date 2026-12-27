@@ -38,10 +38,10 @@ sem perder oportunidades no Brasil, em Portugal e em vagas remotas de outros pa�
 |---|---|---|---|
 | 1 | `fix/curriculo-publico-sem-telefone` | Currículo público PT sem dados pessoais | Concluído (PR #2) |
 | 2 | — | Limpeza do histórico (dados pessoais removidos de todos os commits) | Concluído |
-| 3 | `chore/claude-agents` | Agentes recrutador-tech e dev-senior + este plano | Em andamento |
-| 4 | `refactor/i18n-estrutura` | Textos em `src/i18n/`, Vite multipágina (`/` e `/en/`), metatags e hreflang, seletor de idioma | Pendente |
+| 3 | `chore/claude-agents` | Agentes recrutador-tech e dev-senior + este plano | Concluído (PR #3) |
+| 4 | `refactor/i18n-estrutura` | Textos em `src/i18n/`, Vite multipágina (`/` e `/en/`), metatags e hreflang, seletor de idioma | Concluído (PR #4) |
 | 5 | `feat/conteudo-posicionamento` | Headline, disponibilidade, "Sobre mim", skills com texto, soft skills | Pendente |
-| 6 | `feat/secao-experiencia` | Linha do tempo profissional nos dois idiomas | Pendente |
+| 6 | `feat/secao-experiencia` | Linha do tempo profissional nos dois idiomas | Em andamento |
 | 7 | `feat/projetos-curadoria` | Ordem, cortes, descrições com papel e stack, demo só quando existir | Pendente |
 | 8 | `feat/contato-netlify-forms` | Formulário de contato com honeypot e botão de contato na primeira tela | Pendente |
 | 9 | `feat/site-en` | Revisão final do inglês e currículo público EN | Pendente |

@@ -1,4 +1,5 @@
 import AboutMe from './components/AboutMe'
+import Experience from './components/Experience'
 import Footer from './components/Footer'
 import HardSkill from './components/HardSkill'
 import Header from './components/Header'
@@ -14,6 +15,7 @@ function App() {
       <Header/>
       <SocialLinks/>
       <AboutMe/>
+      <Experience/>
       <HardSkill/>
       <SoftSkill/>
       <Projects/>
