@@ -5,7 +5,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon-max.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- Aplica o tema antes da primeira pintura (espelha useThemeStore.setInitialTheme) -->
+    <!-- Aplica o tema antes da primeira pintura (espelha useThemeStore.setInitialTheme e en/index.html) -->
     <script>
       try {
         const theme = localStorage.getItem('theme');
@@ -36,6 +36,14 @@
       content="Desenvolvedor Fullstack com C#, .NET, React e TypeScript. Conheça meus projetos."
     />
     <meta property="og:image" content="https://avatars.githubusercontent.com/u/128427626?v=4" />
+    <meta property="og:url" content="https://maxmalato.netlify.app/" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- Versões por idioma (mantenha em sincronia com en/index.html) -->
+    <link rel="canonical" href="https://maxmalato.netlify.app/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://maxmalato.netlify.app/" />
+    <link rel="alternate" hreflang="en" href="https://maxmalato.netlify.app/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://maxmalato.netlify.app/en/" />
   </head>
   <body>
     <div id="root"></div>

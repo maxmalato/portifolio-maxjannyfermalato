@@ -17,13 +17,4 @@ export const hardSkills = [
   { name: "Git", icon: "devicon-git-plain-wordmark colored" },
 ];
 
-export const softSkills = [
-  "Organização",
-  "Atenção a detalhes",
-  "Trabalho colaborativo",
-  "Resolução de problemas",
-  "Capacidade analítica",
-  "Comunicação com clientes",
-  "Agilidade",
-  "Empatia",
-];
+// As soft skills ficam em src/i18n (softSkills.items), porque dependem do idioma.

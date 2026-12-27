@@ -1,10 +1,12 @@
+import { t } from "../i18n";
+
 const ProjectCard = ({ title, description, image, demoLink, codeLink, techs }) => {
   return (
     <article className="flex flex-col pt-3 px-2 max-w-[350px] bg-slate-200 rounded-lg transition transform drop-shadow-lg hover:-translate-y-2 dark:bg-slate-600">
       <img
         className="rounded-md w-[90%] mx-4"
         src={image}
-        alt={`Tela do projeto ${title}`}
+        alt={t.projects.imageAlt(title)}
         width={500}
         height={500}
         loading="lazy"
@@ -20,7 +22,7 @@ const ProjectCard = ({ title, description, image, demoLink, codeLink, techs }) =
             href={demoLink}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Acessar o projeto ${title}`}
+            aria-label={t.projects.demoLabel(title)}
           >
             <i className="bx bx-link-alt bx-md bx-tada-hover"></i>
           </a>
@@ -28,7 +30,7 @@ const ProjectCard = ({ title, description, image, demoLink, codeLink, techs }) =
             href={codeLink}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Ver o código de ${title} no GitHub`}
+            aria-label={t.projects.codeLabel(title)}
           >
             <i className="bx bxl-github bx-md bx-tada-hover"></i>
           </a>
