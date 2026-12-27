@@ -7,6 +7,7 @@ export const pt = {
     sideMenu: "Menu lateral",
     items: {
       about: "Sobre mim",
+      experience: "Experiência",
       skills: "Habilidades",
       projects: "Projetos",
     },
@@ -40,6 +41,63 @@ export const pt = {
       "Também atuei como desenvolvedor frontend voluntário na Pipoca Ágil, na squad Popcorners, construindo a plataforma da ONG GABRIEL — uma iniciativa de prevenção ao suicídio que conecta pacientes e psicólogos — com Next.js, TailwindCSS e Prisma, sob Scrum e com code review no GitHub.",
       "Minha abordagem é marcada pela atenção aos detalhes, pelo trabalho em equipe e pela vontade constante de aprender. Fora do código, sou baixista e gosto de passar o tempo com minha família assistindo a um bom filme.",
     ],
+  },
+  experience: {
+    title: "Experiência",
+    educationTitle: "Formação",
+    present: "Presente",
+    // "2025-08" -> "Ago/2025"
+    formatMonth: (value) => {
+      const [year, month] = value.split("-");
+      const months = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"];
+      return month ? `${months[Number(month) - 1]}/${year}` : year;
+    },
+    companyNotes: {
+      vip: "Empresa de leilões",
+      pipoca: "Trabalho voluntário",
+    },
+    roles: {
+      vipDeveloper: {
+        title: "Desenvolvedor Full Stack",
+        bullets: [
+          "Desenvolvo e mantenho APIs RESTful do sistema principal da empresa com C#, .NET, Entity Framework Core e SQL Server, aplicando princípios de Domain-Driven Design (DDD).",
+          "Construo interfaces dinâmicas e tipadas com React e TypeScript, integradas às APIs do backend.",
+          "Uso o conhecimento do negócio, adquirido em mais de 6 anos de suporte ao mesmo sistema, para diagnosticar e corrigir problemas em produção.",
+        ],
+      },
+      vipSupport: {
+        title: "Analista de TI / Suporte Sistêmico",
+        bullets: [
+          "Responsável pela estabilidade e pelo suporte sistêmico das operações em diversas unidades, garantindo a continuidade do negócio.",
+          "Gestão e resolução de chamados técnicos (Lecom, Teams), com foco na integridade dos dados de clientes, comitentes e pátios.",
+          "De Ago/2025 a Ago/2026, conciliei o suporte com o desenvolvimento, até a migração integral para o time de desenvolvimento.",
+        ],
+      },
+      pipocaFrontend: {
+        title: "Desenvolvedor Frontend",
+        bullets: [
+          "Desenvolvimento da plataforma da ONG Gabriel, iniciativa de prevenção ao suicídio que conecta pacientes e psicólogos, com Next.js, TypeScript e Tailwind CSS.",
+          "Integração com banco de dados PostgreSQL via Prisma ORM.",
+          "Atuação integral sob Scrum, com Git/GitHub, Pull Requests e code review.",
+        ],
+      },
+      drSuportiSupport: {
+        title: "Analista de Suporte Técnico",
+        bullets: [
+          "Suporte técnico presencial e remoto a clientes corporativos, incluindo administração e configuração de servidores Windows Server.",
+        ],
+      },
+    },
+    education: {
+      postgradFullStack: {
+        degree: "Pós-Graduação em Desenvolvimento Full Stack",
+        school: "Faculdade Descomplica",
+      },
+      cstNetworks: {
+        degree: "Tecnólogo (CST) em Redes de Computadores",
+        school: "Faculdade Pitágoras, São Luís – MA",
+      },
+    },
   },
   hardSkills: {
     title: "Hard Skills",
