@@ -46,6 +46,19 @@
     <link rel="alternate" hreflang="x-default" href="https://maxmalato.netlify.app/en/" />
   </head>
   <body>
+    <!--
+      Formulário estático para o Netlify detectar o formulário "contato" no deploy.
+      O formulário visível é renderizado pelo React (src/components/Contact.jsx) e envia
+      os mesmos campos. Mantenha os nomes dos campos em sincronia.
+    -->
+    <form name="contato" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="company" />
+      <textarea name="message"></textarea>
+      <input type="text" name="locale" />
+      <input type="text" name="bot-field" />
+    </form>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

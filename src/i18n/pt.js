@@ -9,6 +9,7 @@ export const pt = {
       about: "Sobre mim",
       skills: "Habilidades",
       projects: "Projetos",
+      contact: "Contato",
     },
     language: {
       label: "EN",
@@ -75,6 +76,24 @@ export const pt = {
       gallery: "Buscar imagens e salvar fotos favoritas de forma prática e personalizada.",
       atmos: "Pesquise sobre sua cidade para saber como está o seu clima em tempo real.",
     },
+  },
+  contact: {
+    cta: "Fale comigo",
+    title: "Contato",
+    // O texto termina com o link do LinkedIn (linkedinLabel) e um ponto final.
+    intro: "Tem uma vaga ou um projeto em mente? Envie uma mensagem por aqui ou fale comigo pelo",
+    linkedinLabel: "LinkedIn",
+    fields: {
+      name: "Nome",
+      email: "E-mail",
+      company: "Empresa (opcional)",
+      message: "Mensagem",
+    },
+    submit: "Enviar mensagem",
+    sending: "Enviando...",
+    success: "Mensagem enviada! Obrigado pelo contato. Vou responder pelo e-mail informado.",
+    error: "Não foi possível enviar agora. Tente novamente em instantes ou fale comigo pelo LinkedIn.",
+    privacy: "Seus dados são usados apenas para responder a este contato e não são compartilhados com terceiros.",
   },
   footer: {
     copyright: (year) =>

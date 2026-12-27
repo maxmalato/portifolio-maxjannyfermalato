@@ -1,4 +1,5 @@
 import AboutMe from './components/AboutMe'
+import Contact from './components/Contact'
 import Footer from './components/Footer'
 import HardSkill from './components/HardSkill'
 import Header from './components/Header'
@@ -17,6 +18,7 @@ function App() {
       <HardSkill/>
       <SoftSkill/>
       <Projects/>
+      <Contact/>
       <Footer/>
     </div>
   )
