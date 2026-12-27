@@ -3,4 +3,5 @@ export const navItems = [
   { href: "#aboutMe", key: "about" },
   { href: "#skills", key: "skills" },
   { href: "#projects", key: "projects" },
+  { href: "#contact", key: "contact" },
 ];

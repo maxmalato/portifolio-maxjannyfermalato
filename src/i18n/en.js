@@ -10,6 +10,7 @@ export const en = {
       about: "About me",
       skills: "Skills",
       projects: "Projects",
+      contact: "Contact",
     },
     language: {
       label: "PT",
@@ -76,6 +77,24 @@ export const en = {
       gallery: "Search for images and save your favorite photos in a practical, personalized way.",
       atmos: "Search for your city and check the weather in real time.",
     },
+  },
+  contact: {
+    cta: "Contact me",
+    title: "Contact",
+    // O texto termina com o link do LinkedIn (linkedinLabel) e um ponto final.
+    intro: "Have a role or a project in mind? Send me a message here or reach out on",
+    linkedinLabel: "LinkedIn",
+    fields: {
+      name: "Name",
+      email: "Email",
+      company: "Company (optional)",
+      message: "Message",
+    },
+    submit: "Send message",
+    sending: "Sending...",
+    success: "Message sent! Thank you for reaching out. I'll reply to the email you provided.",
+    error: "The message could not be sent right now. Please try again shortly or reach out on LinkedIn.",
+    privacy: "Your information is used only to reply to this message and is never shared with third parties.",
   },
   footer: {
     copyright: (year) => `Copyright © ${year} Maxjannyfer Malato. All rights reserved.`,
